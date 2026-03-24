@@ -1,0 +1,140 @@
+:root{
+    --Blue-100: hsl(225, 100%, 94%);
+    --Blue-700: hsl(245, 75%, 52%);
+    --Blue-50: hsl(225, 100%, 98%);
+    --Gray-600: hsl(224, 23%, 55%);
+    --Blue-950: hsl(223, 47%, 23%);
+}
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: #E0E8FF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.card{
+    margin: 0;
+    max-width: 375px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+.img > img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px 20px 0px 0px;
+    margin-bottom: 20px;
+}
+.body{
+    padding: 20px;
+}
+.text1 h1 {
+    text-align: center;
+    color: var(--Blue-950);
+    margin-bottom: 20px;
+    font-family: "Red Hat Display", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 23px;
+}
+.text1 p{
+    text-align: center;
+    font-size: 15px;
+    color: var(--Gray-600);
+    font-family: "Red Hat Display", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+}
+.pagamento{
+    background-color: var(--Blue-50);
+    border-radius: 12px;
+    margin: 25px 0;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 420px;
+    font-family: "Red Hat Display", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+.plan-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.icon{
+    width: 40px;
+    height: 40px;
+    background: #e0e5ff;
+    border-radius: 50%;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+}
+.text strong{
+    font-size: 14px;
+    color: var(--Blue-950);
+}
+.text span{
+    font-size: 13px;
+    color: var(--Gray-600);
+}
+.change{
+    font-size: 13px;
+    color: var(--Blue-700);
+    font-weight: bold;
+    text-decoration: none;
+}
+.change:hover{
+    color: #766CF1;
+    text-decoration: underline;
+}
+.blue{
+    background-color: var(--Blue-700);
+    box-shadow: 0 10px 20px rgba(56, 41, 224, 0.35);
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+    padding: 14px;
+    margin: 20px 0;
+    font-family: "Red Hat Display", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 12px;
+
+}
+.blue:hover{
+    background-color: #766CF1
+;
+    color: var(--Blue-100);
+}
+.white{
+    background-color: none;
+    color: var(--Gray-600);
+    text-align: center;
+    padding: 0;
+    margin:30px 0px 13px 0px;
+    font-family: "Red Hat Display", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 12px;
+}
+.white:hover{
+    color: var(--Blue-950);
+}
+.blue,
+.change,
+.white {
+    transition: all 0.3s ease;
+}
